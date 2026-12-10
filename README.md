@@ -19,9 +19,8 @@
 
 ### Tech stack
 
-<!-- Keep the icons for technologies you use; remove the rest. -->
 <p>
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,react,nodejs,sql,git" alt="Tech stack">
+  <img src="https://skillicons.dev/icons?i=js,java,spring,nextjs,react,php,cs,nodejs,flutter,dotnet,git,mysql,mongodb,tailwind,postman,figma,wordpress" alt="JavaScript, Java, Spring, Next.js, React, PHP, C#, Node.js, Flutter, .NET, Git, MySQL, MongoDB, Tailwind CSS, Postman, Figma, and WordPress">
 </p>
 
 ### Connect with me
