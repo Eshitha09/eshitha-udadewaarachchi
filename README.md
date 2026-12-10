@@ -15,4 +15,8 @@
 
 ### Connect with me
 
-<a href="mailto:eshithasuradin123@gmail.com">Email me</a>
+### Connect with me
+
+<a href="mailto:eshithasuradin123@gmail.com">Email</a>
+&nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/eshitha-udadewaarachchi">LinkedIn</a>
